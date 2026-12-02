@@ -291,3 +291,6 @@ Na solução proposta, a análise computacional e os fundamentos de Inteligênci
 * **PYTHON SOFTWARE FOUNDATION.** Mais ferramentas de controle de fluxo. Disponível em: https://docs.python.org/pt-br/3/tutorial/controlflow.html
 * **PYTHON SOFTWARE FOUNDATION.** Técnicas de ordenação. Disponível em: https://docs.python.org/pt-br/3/howto/sorting.html
 * **PYTHON SOFTWARE FOUNDATION.** `sqlite3` — Interface para bancos de dados SQLite. Disponível em: https://docs.python.org/pt-br/3/library/sqlite3.html
+* **SCA** https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/meio-ambiente/regularizacao-ambiental/regularizacao-ambiental
+* **SAT** https://teknasolucoes.com.br/produtos/sat.php
+* **CFTV** https://www.tp-link.com/br/blog/2969/sistema-cftv-o-que-%C3%A9-como-funciona-e-principais-componentes/
