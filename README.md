@@ -282,6 +282,18 @@ Na solução proposta, a análise computacional e os fundamentos de Inteligênci
 1. **Diagnóstico Determinístico e Rastreável:** Uso de estruturas de dados indexadas, algoritmos de ordenação e regras condicionais hierárquicas para filtrar ruídos operacionais, calcular o Índice de Saúde e justificar cada recomendação de forma auditável.
 2. **Análise Preditiva de Tendências:** Aplicação de **regressão linear simples** sobre a série temporal do Índice de Saúde de cada equipamento, permitindo identificar tendências negativas (queda gradual de desempenho) e antecipar manutenções antes que o ativo atinja o estado crítico.
 
+## Plano para a Sprint 02
+
+Na próxima etapa, o foco passará da concepção documental para o desenvolvimento funcional do protótipo do CMA, seguindo a sequência abaixo:
+
+| Etapa | Funcionalidade a Desenvolver | Descrição Técnica | Tecnologias Previstas |
+| :---: | :--- | :--- | :--- |
+| **1** | **Base de Dados e Massa Simulada** | Criação do esquema relacional e geração de datasets simulados realistas (CFTV, PMV, SAT, SCA e Callbox) cobrindo cenários normais, de degradação e críticos. | Python (`csv`, `json`, `datetime`), SQLite (`sqlite3`) |
+| **2** | **Módulo de Validação e Cálculo de IS** | Implementação das funções `validar_dados()` e `calcular_indice_saude()`, com tratamento de inconsistências e remoção de alarmes duplicados. | Python (estruturas de dados, funções modulares) |
+| **3** | **Motor de Classificação e Priorização** | Implementação da árvore de decisão hierárquica (`classificar_equipamento()`), cruzamento com criticidade operacional e registro auditável de diagnósticos. | Python (`sorted()`, lógica condicional) |
+| **4** | **Análise de Tendência Preditiva** | Implementação do cálculo de inclinação da série histórica do IS por regressão linear simples para alertar degradação silenciosa. | Python (`numpy` / `scikit-learn` ou estatística nativa) |
+| **5** | **Painel Operacional (Dashboard)** | Construção da interface visual com cards de resumo, lista ordenada por prioridade, gráficos de saúde/tendência e visualização da malha. | Python (`Streamlit` ou `CustomTkinter` + `Matplotlib`/`Plotly`) |
+
 
 ## Referências
 
