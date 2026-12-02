@@ -9,7 +9,7 @@
 
 ---
 
-Disclaimer: A utilização de IA do Gemini foi para criar uma versão desse texto bruto em markdown, fluxogramas e utilizamos o site https://mermaid.live/ para criar fluxogramas.
+Disclaimer: A utilização de IA do Gemini foi para criar uma versão desse texto bruto em markdown, fluxogramas e utilizamos o site https://mermaid.live/ para criar fluxogramas. E auxílio para ter um norte nos planos da próxima sprint.
 
 ## Descrição do Problema e Contexto do Desafio
 
