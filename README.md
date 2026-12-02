@@ -9,6 +9,8 @@
 
 ---
 
+Disclaimer: A utilização de IA do Gemini foi para criar uma versão desse texto bruto em markdown, fluxogramas e utilizamos o site https://mermaid.live/ para criar fluxogramas.
+
 ## Descrição do Problema e Contexto do Desafio
 
 A **Motiva** opera infraestruturas rodoviárias que dependem de equipamentos tecnológicos críticos para garantir a segurança viária, a fluidez do tráfego e a continuidade dos serviços. Embora esses ativos gerem continuamente telemetria, logs de funcionamento, alarmes e registros de manutenção, essas informações costumam estar dispersas em diferentes sistemas e planilhas.
